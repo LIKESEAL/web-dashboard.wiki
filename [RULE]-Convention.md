@@ -7,7 +7,7 @@
 - \<label> : \<JYSYSW> 
 
 - 제목의 길이는 최대 40글자까지 한글로 간단 명료하게 작성 (<> 빼고 작성)
-- ex) update git-commit-template : JY_1v
+- ex) update git-commit-template : JY
 - 제목을 작성하고 반드시 빈 줄 한 줄을 만들어야 함 
 - 제목에 .(마침표) 금지 
 - <label> 리스트 
@@ -22,7 +22,7 @@
 - test : 테스트 (테스트 코드 추가, 수정, 삭제: 비즈니스 로직 변경 없음)
 - etc : 기타 변경사항 
 
-<description> 
+- \<description> 
 - 내용의 길이는 한 줄당 60글자 내외에서 줄 바꿈. 한글로 간단 명료하게 작성 
 - 어떻게 보다는 무엇을, 왜 변경했는지를 작성할 것 (필수) 
 
