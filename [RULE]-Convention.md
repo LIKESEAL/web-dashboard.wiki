@@ -4,7 +4,7 @@
 
 # Commit Template
 
-[label] : <JYSYSW> 
+- \<label> : \<JYSYSW> 
 
 - 제목의 길이는 최대 40글자까지 한글로 간단 명료하게 작성 (<> 빼고 작성)
 - ex) update git-commit-template : JY_1v
